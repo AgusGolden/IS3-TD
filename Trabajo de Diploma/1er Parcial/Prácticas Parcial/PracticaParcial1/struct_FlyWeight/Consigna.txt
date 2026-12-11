@@ -1,0 +1,8 @@
+﻿La Dirección General de Transporte nos pide desarrollar un software que les permita
+gestionar toda su flota de vehículos del país. De cada vehículo se conoce marca.
+Modelo, color, matrícula y DNI del conductor. Como es de esperar, el sistema correrá
+en un equipamiento con muy poca memoria, por lo que no será viable mantener una
+instancia de cada vehículo que se encuentre en la flota.
+Realice el diagrama de clases y la aplicación correspondiente en C# utilizando patrones
+de diseño para resolver el problema de la memoria acotada.
+

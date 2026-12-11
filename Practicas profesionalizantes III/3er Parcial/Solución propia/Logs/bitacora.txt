@@ -1,0 +1,5 @@
+{"Fecha":"2026-12-11T15:17:52.2986424-03:00","Conectado":true,"Carga":40,"TiempoCarga":60,"TiempoUso":0}
+{"Fecha":"2026-12-11T15:17:52.3766443-03:00","Conectado":false,"Carga":100,"TiempoCarga":0,"TiempoUso":200}
+{"Fecha":"2026-12-11T15:17:52.3771041-03:00","Conectado":true,"Carga":55,"TiempoCarga":45,"TiempoUso":0}
+{"Fecha":"2026-12-11T15:17:52.3774282-03:00","Conectado":false,"Carga":55,"TiempoCarga":45,"TiempoUso":110}
+{"Fecha":"2026-12-11T15:17:52.3777992-03:00","Conectado":true,"Carga":55,"TiempoCarga":45,"TiempoUso":0}

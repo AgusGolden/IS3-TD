@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Capas/PruebasPatrones.Domain.csproj" />
+  <Project Path="Capas/PruebasPatrones.Services.csproj" />
+  <Project Path="Capas/PruebasPatrones.DAL.csproj" />
+  <Project Path="Capas/PruebasPatrones.BLL.csproj" />
+  <Project Path="Capas/PruebasPatrones.UI.csproj" />
+</Solution>

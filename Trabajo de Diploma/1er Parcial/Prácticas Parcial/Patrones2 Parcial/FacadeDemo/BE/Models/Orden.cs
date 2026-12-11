@@ -1,0 +1,1 @@
+namespace BE.Models; public class Orden{ public string Sku{get;set;}=""; public int Cant{get;set;} ; public string Direccion{get;set;}=""; }

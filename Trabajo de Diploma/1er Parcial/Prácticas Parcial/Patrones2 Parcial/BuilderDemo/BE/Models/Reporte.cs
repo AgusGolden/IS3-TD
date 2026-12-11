@@ -1,0 +1,2 @@
+namespace BE.Models;
+public class Reporte { public string Titulo { get; set; } = ""; public List<string> Secciones { get; set; } = new(); public bool ConPortada { get; set; } public bool ConIndices { get; set; } public override string ToString()=>$"{Titulo} | Portada={ConPortada} | Índices={ConIndices} | Secciones={Secciones.Count}"; }

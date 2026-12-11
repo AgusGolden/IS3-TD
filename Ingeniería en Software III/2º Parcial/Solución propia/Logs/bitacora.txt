@@ -1,0 +1,12 @@
+2025-07-11 19:24:57 - Info: Todo ok
+2025-07-11 19:24:57 - Error: CriticalError: se rompió el sistema
+2025-07-11 19:24:57 - Error: FatalError: destrucción total
+2025-07-11 20:09:32 - Info: Todo ok
+2025-07-11 20:09:32 - Error: CriticalError: se rompió el sistema
+2025-07-11 20:09:32 - Error: FatalError: destrucción total
+2025-07-11 20:09:50 - Info: Todo ok
+2025-07-11 20:09:50 - Error: CriticalError: se rompió el sistema
+2025-07-11 20:09:50 - Error: FatalError: destrucción total
+2025-07-11 20:12:54 - Info: Todo ok
+2025-07-11 20:12:54 - Error: CriticalError: se rompió el sistema
+2025-07-11 20:12:54 - Error: FatalError: destrucción total

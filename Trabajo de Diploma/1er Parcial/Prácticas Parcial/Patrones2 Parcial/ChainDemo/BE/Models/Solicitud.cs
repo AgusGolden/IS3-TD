@@ -1,0 +1,1 @@
+namespace BE.Models; public class Solicitud{ public decimal Monto{get;set;} public string Motivo{get;set;}=""; }

@@ -1,0 +1,84 @@
+[2025-07-18 21:25:48] 
+Conectado: Sí 
+ Carga: 0% 
+ TiempoCarga: 100 
+ TiempoUso: 0
+
+[2025-07-18 21:25:49] 
+Conectado: Sí 
+ Carga: 0% 
+ TiempoCarga: 100 
+ TiempoUso: 0
+
+[2025-07-18 21:25:49] 
+Conectado: Sí 
+ Carga: 20% 
+ TiempoCarga: 80 
+ TiempoUso: 0
+
+[2025-07-18 21:25:49] 
+Conectado: Sí 
+ Carga: 40% 
+ TiempoCarga: 60 
+ TiempoUso: 0
+
+[2025-07-18 21:25:50] 
+Conectado: Sí 
+ Carga: 60% 
+ TiempoCarga: 40 
+ TiempoUso: 0
+
+[2025-07-18 21:25:50] 
+Conectado: Sí 
+ Carga: 80% 
+ TiempoCarga: 20 
+ TiempoUso: 0
+
+[2025-07-18 21:25:50] 
+Conectado: Sí 
+ Carga: 100% 
+ TiempoCarga: 0 
+ TiempoUso: 0
+
+[2025-07-18 21:25:50] 
+Conectado: No 
+ Carga: 100% 
+ TiempoCarga: 0 
+ TiempoUso: 200
+
+[2025-07-18 21:25:50] 
+Conectado: No 
+ Carga: 100% 
+ TiempoCarga: 0 
+ TiempoUso: 200
+
+[2025-07-18 21:25:50] 
+Conectado: No 
+ Carga: 80% 
+ TiempoCarga: 20 
+ TiempoUso: 160
+
+[2025-07-18 21:25:50] 
+Conectado: No 
+ Carga: 60% 
+ TiempoCarga: 40 
+ TiempoUso: 120
+
+[2025-07-18 21:25:51] 
+Conectado: No 
+ Carga: 40% 
+ TiempoCarga: 60 
+ TiempoUso: 80
+
+[2025-07-18 21:25:51] 
+Conectado: No 
+ Carga: 20% 
+ TiempoCarga: 80 
+ TiempoUso: 40
+
+[2025-07-18 21:25:51] 
+Conectado: No 
+ Carga: 0% 
+ TiempoCarga: 100 
+ TiempoUso: 0
+

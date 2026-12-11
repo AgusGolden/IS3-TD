@@ -1,0 +1,21 @@
+CONSIGNA
+- clase bateria con: conectado (bool [bateria esta cargada?]), carga(int [porcentaje]), tiempocarga(int [minutos estimados restantes de carga]) y tiempouso(int [minutos estimados restantes de uso])
+- notificar - metodo notificar cambio en bateria (cuando el atributo conectado cambia)
+- usar objeto SuscriptorVisual (si la bat esta cargada o no, % bat, tiempo restante de carga (si no esta cargada al 100%), tiempo de uso (si la bat se desconecta de tension)
+- escribir en una bitacora cada cambio en el estado de la bat, esta clase es SuscriptorBitacora y debe escribir visualmente los datos de SuscriptorVisual.
+- diseño en c# en visual studio, utilizando arq en capas y patrones de diseño.
+CONSIDERACIONES
+- correcta suscripcion/desuscripcion de observadores
+- notif autom al cambioar conectado
+- relacion 1 a * entre bateria y los que se suscriban
+- calcular bien tiempocarga, tiempouso, (mins restantes)
+- validar rangos de 0 a 100 (%)
+- salida a consola clara y con formato
+- actualizacion en vivo al cambiar estados
+- visualizacion diferenciada carga vs uso
+- persistencia en bitacora.txt
+- manejo de archivos (actualizacion/creacion)
+- registro timestamps en cada evento
+- manejo de excepciones
+- arquitectura (diseño gral)
+- comentarios y documentacion (este no aplica)

@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <RootNamespace>PruebasPatrones</RootNamespace>
+    <AssemblyName>PruebasPatrones</AssemblyName>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AppConfig>..\PruebasPatrones\App.config</AppConfig>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\PruebasPatrones\Program.cs" />
+    <Compile Include="..\PruebasPatrones\**\UI\*.cs" />
+    <None Include="..\PruebasPatrones\App.config" Link="App.config" />
+    <ProjectReference Include="PruebasPatrones.Domain.csproj" />
+    <ProjectReference Include="PruebasPatrones.Services.csproj" />
+    <ProjectReference Include="PruebasPatrones.DAL.csproj" />
+    <ProjectReference Include="PruebasPatrones.BLL.csproj" />
+  </ItemGroup>
+</Project>

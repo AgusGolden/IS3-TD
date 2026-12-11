@@ -1,0 +1,8 @@
+[10/07/2025 9:12:49] [Information] [Mensaje de prueba]
+[10/07/2025 9:12:49] [Information] [Probando]
+[10/07/2025 9:12:49] [Warning] [mensaje]
+[10/07/2025 9:12:49] [Error] [Exception custom]
+[10/07/2025 9:19:03] [Information] [Mensaje de prueba]
+[10/07/2025 9:19:03] [Information] [Probando]
+[10/07/2025 9:19:03] [Warning] [mensaje]
+[10/07/2025 9:19:03] [Error] [Exception custom]
